@@ -24,6 +24,7 @@ This part manages the reading and writing of files, providing a two-way interfac
 
 - [x] integrate a templating system
 - [ ] write default UI
+- [ ] implement front-end logic
 
 ---
 
