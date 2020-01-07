@@ -9,7 +9,7 @@ First we need a wiki with the most basic flat file cms functionality:
 This part manages the reading and writing of files, providing a two-way interface between a wiki item and a file on disk.
 
 - [x] construct tree structure
-- [ ] integrate metadata
+- [x] integrate metadata
 - [ ] write back
 - [ ] notify on file change
 - [ ] notify on folder change
@@ -22,7 +22,7 @@ This part manages the reading and writing of files, providing a two-way interfac
 
 ## User Interface
 
-- [ ] integrate a templating system
+- [x] integrate a templating system
 - [ ] write default UI
 
 ---
