@@ -14,6 +14,7 @@ This part manages the reading and writing of files, providing a two-way interfac
 - [ ] notify on file change
 - [ ] notify on folder change
 - [ ] notify on new file
+- [ ] support for different file types
 
 ## Content Parsing and Generating
 
