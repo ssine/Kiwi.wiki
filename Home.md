@@ -1,31 +1,31 @@
 Welcome to the wiki of Kiwi!
 
-Here is the layout of the project.
+This is about the thoughts behind the designing and architecture of the project.
 
-First we need a wiki with the most basic flat file cms functionality:
-
-## File Management
-
-This part manages the reading and writing of files, providing a two-way interface between a wiki item and a file on disk.
-
-- [x] construct tree structure
-- [x] integrate metadata
-- [x] write back
-- [ ] notify on file change
-- [ ] notify on folder change
-- [ ] notify on new file
-- [x] support for different file types
-
-## Content Parsing and Generating
-
-- [x] design of item class
-- [x] embed new syntax into other markup languages
-
-## User Interface
-
-- [x] integrate a templating system
-- [x] write default UI
-- [x] implement front-end logic
-
----
-
+* Editing
+  * Editors: Monaco, Vditor, Images, etc.
+  * URI & Titles
+  * Headers
+  * Formatters (Markdown, Typescript)
+* Rendering
+  * Macro & Plugins
+  * Parsers: Markdown, Asciidoc, Wikitext, Plaintext, Medias, etc.
+  * Source map
+* Storage
+  * Local folder
+  * SQLite
+  * ...
+* Infrastructure
+  * Boot: Client, Server
+  * Config
+  * Error
+  * Authentication & Authorization
+  * Client-Server Protocol
+  * Utils
+  * Logging
+* UI
+  * Tree View
+  * Content Flow
+* API
+  * Scripting API
+  * HTTP API
