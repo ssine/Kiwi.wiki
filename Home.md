@@ -1,4 +1,4 @@
-Welcome to the Kiwi wiki!
+Welcome to the wiki of Kiwi!
 
 Here is the layout of the project.
 
@@ -10,22 +10,22 @@ This part manages the reading and writing of files, providing a two-way interfac
 
 - [x] construct tree structure
 - [x] integrate metadata
-- [ ] write back
+- [x] write back
 - [ ] notify on file change
 - [ ] notify on folder change
 - [ ] notify on new file
-- [ ] support for different file types
+- [x] support for different file types
 
 ## Content Parsing and Generating
 
-- [ ] design of item class
-- [ ] embed new syntax into other markup languages
+- [x] design of item class
+- [x] embed new syntax into other markup languages
 
 ## User Interface
 
 - [x] integrate a templating system
-- [ ] write default UI
-- [ ] implement front-end logic
+- [x] write default UI
+- [x] implement front-end logic
 
 ---
 
